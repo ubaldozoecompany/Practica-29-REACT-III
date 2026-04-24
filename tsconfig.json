@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "es5", // o es6, esnext, etc.
+            "ignoreDeprecations": "6.0",
+    "lib": [
+      "dom",        // <--- Esta es la que falta
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx"
+  },
+  "include": ["src"]
+}
